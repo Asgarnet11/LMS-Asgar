@@ -1,5 +1,7 @@
-// src/types/course.ts
+import { ReactNode } from "react";
+
 export interface Lesson {
+  duration: ReactNode;
   id: number;
   title: string;
   content: string;
